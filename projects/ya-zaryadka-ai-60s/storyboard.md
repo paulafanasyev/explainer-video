@@ -1,27 +1,38 @@
-# Я-Зарядка AI — storyboard (60 s)
+# Я-Зарядка AI — обзорный фильм проекта
 
-**Master:** 16:9, 1920×1080, 30 fps.  
-**Language:** Russian.  
-**Visual direction:** TED-Ed editorial cutout + Kurzgesagt-inspired bold vector animation. Original artwork; do not copy any channel's characters or exact compositions.  
-**Palette:** fresh green, turquoise, sunny yellow, warm white, deep blue accents.  
-**Character rule:** Pico may appear as a small friendly voice companion. Do not include Gurny.
+**Формат:** 16:9, 1920×1080, 30 fps. **Длительность:** ориентир 2:00–2:20 (подогнать по фактической русской озвучке).  
+**Язык:** русский. **Стиль:** авторская анимация на стыке TED-Ed paper-cut и яркой векторной инфографики Kurzgesagt: выразительные персонажи, объёмные многослойные декорации, плавные пролёты камеры, насыщенные зелёный/бирюзовый/жёлтый/белый. Не копировать конкретные чужие сцены или персонажей.  
+**Герои:** ребёнок, родитель/опекун, небольшой дружелюбный Пико. Гурного не показывать.  
+**Главная мысль:** «Я-Зарядка AI» — семейная среда для движения, обучения, творчества, финансовой грамотности и мотивации.
 
-| Time | Picture / camera | On-screen copy | Audio |
-|---|---|---|---|
-| 0–5 | Static grey room. A bright green motion trail sweeps across frame; child stands and follows it. Fast push-in. | «А если зарядка станет приключением?» | Short whoosh, upbeat music starts. |
-| 5–13 | Smartphone rotates into view. App home screen; age groups appear as four large readable tiles. | «Упражнения по возрасту» / «5–7 · 8–11 · 12–15 · 16–18» | VO introduces the app. Soft UI clicks. |
-| 13–23 | Child performs a simple side-step / arm raise. Camera view becomes a clean abstract pose outline; no biometric or medical graphics. | «Камера помогает проверить выполнение» | Light rhythmic beat; subtle tracking ticks. |
-| 23–33 | Three-step visual chain: movement → pose analysis → helpful tip. A feedback card appears; Pico encourages from the side. | «Движение → анализ → подсказка» / «Попробуй медленнее» / «Отлично, продолжай!» | Pico: «Отлично! Попробуем ещё раз?» |
-| 33–43 | Match cuts between the four age bands doing age-appropriate simple movements; one parent joins a child. | «Двигаться регулярно — проще вместе» | Music lifts; natural movement Foley. |
-| 43–52 | Phone displays a simple completed-session checkmark and next activity; family celebrates with a small high-five. | «Полезная привычка каждый день» | VO explains small daily steps. |
-| 52–60 | Clean bright brand end-card. App title, simple motion-line motif, website large and centered. | «Я-Зарядка AI» / «Движение → привычка → новые возможности» / «Я-Зарядка.рф» | VO CTA; music resolves. |
+## Монтажный план
 
-## Narration timing
-Use `narration.txt` as the voiceover master. Align captions to the generated speech rather than guessing fixed word timings. Keep captions to 1–2 lines and inside the safe area.
+| Блок | Картинка и движение камеры | Текст на экране |
+|---|---|---|
+| 1. Хук | Ребёнок смотрит на множество разрозненных дел. Они складываются в яркую карту-приключение; камера ныряет в неё. | «Расти. Учиться. Двигаться. Создавать.» |
+| 2. Мир проекта | В центре смартфон с названием «Я-Зарядка AI». Вокруг раскрываются пять направлений как отдельные живые миры. | «Одна платформа — много возможностей» |
+| 3. Зарядка | Ребёнок выполняет простые безопасные движения; графический контур показывает позу, счётчик повторений иллюстрирует занятие. Пико подбадривает. | «Движение и зарядка» / «Пико рядом» |
+| 4. Обучение | Переход через раскрывающуюся книгу: числа, логические последовательности, задачки и игровые карточки. | «Математика и логика» |
+| 5. Финансовая грамотность | Ребёнок выбирает цель-копилку. Монеты/жетоны раскладываются на «цель», «план», «накопления», «выбор». Никаких обещаний реальных выплат от платформы. | «Цели • планирование • накопления» |
+| 6. Семейная мотивация | Родитель в приложении/условной семейной карточке задаёт дело и сам устанавливает награду. Ребёнок выполняет, отмечает, взрослый подтверждает. Затем ребёнок добавляет жетон к своей цели. Важно показать: размер и вид награды определяет семья, не сервис. | «Задачу и награду выбирает семья» / «Выполнил → отметил → взрослый подтвердил» |
+| 7. Творчество | Цветные мазки превращаются в рисунок, поделку, музыкальные/визуальные образы. Показать творчество как пространство самовыражения, не приписывать конкретные инструменты, если их нет в текущей сборке. | «Творчество и воображение» |
+| 8. Добрые дела и привычки | Сердца/символы добрых дел, полив растения, помощь дома, семейная прогулка; затем вода, отдых, сон как понятные пиктограммы полезных привычек. | «Добрые дела» / «Полезные привычки» |
+| 9. Вместе | Родитель и ребёнок выбирают следующую цель; карта направлений соединяется в один маршрут. Пико сопровождает. | «Развиваемся вместе — без гонки и сравнения» |
+| 10. Призыв | Чистый брендовый финал с названием, адресом сайта, кнопками/иконками Web и Android/RuStore, затем Planeta. | «Попробуйте веб-версию» / «Скачайте на Android» / «Поддержите проект на Planeta.ru» |
 
-## Accuracy and safety
-- Do not claim medical outcomes, guaranteed posture correction, weight loss, or injury prevention.
-- The local-processing / no-cloud-upload statement must match the shipped app build before public release.
-- Do not invent app screens, analytics, awards, user counts, or accuracy statistics. Use simplified illustrative UI if a current screenshot is unavailable.
-- Keep all Russian text exact, legible, and large enough for mobile viewing.
-- Show simple, low-impact movements with clear space around the child; no risky stunts.
+## Финальный экран и ссылки
+- Сайт и веб-версия: https://я-зарядка.рф
+- Android: https://rustore.ru/catalog/app/app.vercel.yazaryadka
+- Поддержка проекта: https://planeta.ru/campaigns/ya-zaryadkaai
+
+Показывать адреса крупно, без QR-кодов, если они не проверены и не сгенерированы из этих точных URL.
+
+## Текстовые/фактические ограничения
+- Возрастные профили в актуальном публичном описании: 5–7, 8–11, 12–15, 16–18 лет.
+- Вознаграждение за семейное задание задаёт родитель/взрослый/опекун; взрослый подтверждает выполнение. Не говорить, что платформа автоматически выплачивает деньги или что награда обязательна.
+- Финансовая грамотность объясняется как обучение целям, планированию, накоплению, расходам и разумному выбору; не превращать это в финансовые обещания.
+- Не обещать медицинских результатов, похудения, исправления осанки или гарантированной точности распознавания.
+- Обработка изображения локально на телефоне и отсутствие отправки видео в облако можно заявлять только если это подтверждено именно той версией приложения, которую рекламируем.
+- Не выдумывать количество пользователей, награды, партнёров, статистику, результаты пилотов, функции или сроки.
+- Если творчество/отдельные инструменты, задания и интерфейсы ещё развиваются, визуализировать их как направления проекта/развития, не показывать как уже доступную кнопку в приложении.
+- Все титры и субтитры — грамотный русский язык, крупный размер, безопасные поля.
