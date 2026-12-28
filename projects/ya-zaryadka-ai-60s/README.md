@@ -1,24 +1,27 @@
-# Я-Зарядка AI — 60-second explainer
+# Я-Зарядка AI — обзорный фильм проекта
 
-This project folder contains the first Russian-language promo video brief for Я-Зарядка AI.
+Полноценный обзорный ролик о направлениях проекта, семейной мотивации и способах присоединиться.
 
-## Files
-- `narration.txt` — Russian voiceover master.
-- `storyboard.md` — timed scene plan, on-screen copy, audio cues, and factual guardrails.
+## Сценарные материалы
+- `narration.txt` — полный текст русской дикторской озвучки.
+- `storyboard.md` — монтажный план, визуальные сцены, титры, ссылки и фактологические ограничения.
 
-## Render target
-- 60 seconds, 16:9, 1920×1080, 30 fps.
-- Russian voiceover, synchronized Russian subtitles, light upbeat music and restrained sound effects.
-- Visual direction: original TED-Ed editorial cutout + bold vector motion graphics.
-- Final delivery: H.264 MP4 plus poster frame and subtitle SRT.
+## Основные темы
+1. Зарядка и безопасная физическая активность с сопровождением Пико.
+2. Математика и логика.
+3. Финансовая грамотность: цели, планирование, накопления, расходы и выбор.
+4. Семейная мотивация: взрослый задаёт задачу и устанавливает награду; ребёнок выполняет и отмечает, взрослый подтверждает.
+5. Творчество и самовыражение.
+6. Добрые дела и полезные привычки.
+7. Семейное участие.
 
-## Engine workflow
-Follow `skills/explainer-video/SKILL.md`:
-1. Read the selected style guide and demo; use the full engine checkout.
-2. Generate voice and word-aligned captions from `narration.txt`.
-3. Author the scene under this project directory using the shared runtime.
-4. Run dual-aspect readcheck before rendering.
-5. Render the 16:9 MP4, extract review frames, and inspect them before release.
+## Призыв к действию
+- Веб-версия: https://я-зарядка.рф
+- Android / RuStore: https://rustore.ru/catalog/app/app.vercel.yazaryadka
+- Поддержать проект: https://planeta.ru/campaigns/ya-zaryadkaai
+
+## Рендер
+Ориентир 2:00–2:20, 16:9, 1920×1080, 30 fps; русский голос, синхронные русские субтитры, музыкальная подложка и звуковые акценты. Следовать `skills/explainer-video/SKILL.md`: TTS и word alignment → сцены → dual-aspect readcheck → MP4 → просмотр контрольных кадров.
 
 ## Release gate
-The video is not approved for public release until the privacy wording is checked against the actual shipped app build and all Russian titles/subtitles are visually reviewed.
+Перед публикацией сверить демонстрируемые функции с текущей веб- и Android-сборками. Не выдавать планы за работающие возможности. Отдельно подтвердить формулировку о локальной обработке камеры в рекламируемой версии.
